@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A bilingual grocery checklist for the 5-pinto meal plan.">
+    <meta name="description" content="A compact grocery checklist for the pinto meal plan.">
     <title>5-pinto · Grocery List</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,72 +13,37 @@
   </head>
   <body>
     <header class="site-header">
-      <div class="topbar shell">
-        <div class="repo-identity">
-          <a class="repo-name" href="index.html">nattapongsindhu / 5-pinto</a>
-          <span class="visibility">Private</span>
-        </div>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">
-          <span aria-hidden="true" data-theme-icon>◐</span>
-          <span data-theme-label>Dark mode</span>
-        </button>
-      </div>
-      <nav class="repo-nav shell" aria-label="Primary navigation">
-        <a href="index.html"><span>Overview</span><span class="th">(ภาพรวม)</span></a>
-        <a href="prep.html"><span>Prep &amp; Storage</span><span class="th">(การเตรียมและการจัดเก็บ)</span></a>
-        <a class="active" href="grocery.html"><span>Grocery List</span><span class="th">(รายการซื้อของ)</span></a>
-      </nav>
+      <div class="topbar shell"><div class="repo-identity"><a class="repo-name" href="index.html">nattapongsindhu / 5-pinto</a><span class="visibility">Private</span></div><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false"><span aria-hidden="true" data-theme-icon>◐</span><span data-theme-label>Dark mode</span></button></div>
+      <nav class="repo-nav shell" aria-label="Primary navigation"><a href="index.html">Overview</a><a href="prep.html">Prep &amp; Storage</a><a class="active" href="grocery.html">Grocery List</a></nav>
     </header>
-
-    <main class="container page">
-      <section class="page-intro" aria-labelledby="grocery-title">
-        <div class="eyebrow">SHOPPING LIST<span class="th">(รายการซื้อของ)</span></div>
-        <h1 id="grocery-title">Grocery Checklist<span class="th">(เช็กลิสต์รายการซื้อของ)</span></h1>
-        <p>Check each item as you shop.<span class="th">(ติ๊กแต่ละรายการเมื่อซื้อแล้ว)</span></p>
-      </section>
-
+    <main class="container">
+      <section class="page-intro" aria-labelledby="grocery-title"><h1 id="grocery-title">Grocery Checklist</h1><p>Check each item as you shop.</p></section>
       <section class="grocery-card" aria-label="Grocery checklist">
-        <div class="grocery-toolbar">
-          <div class="bilingual">
-            <h2>14 items</h2>
-            <span class="th">(14 รายการ)</span>
-          </div>
-          <div class="grocery-actions">
-            <span class="counter" data-grocery-count aria-live="polite">0 / 14 checked</span>
-            <button class="reset-button" type="button" data-reset>Reset</button>
-          </div>
-        </div>
+        <div class="grocery-toolbar"><span>14 items</span><div class="grocery-actions"><span class="counter" data-grocery-count aria-live="polite">0 / 14 checked</span><button class="reset-button" type="button" data-reset>Reset</button></div></div>
         <div class="category-grid">
-          <section class="category-card" aria-labelledby="proteins-title">
-            <h2 id="proteins-title">Proteins<span class="th">(โปรตีน)</span></h2>
-            <label class="check-item"><input type="checkbox" data-grocery="chicken-thighs"><span class="item-text"><span>Boneless chicken thighs</span><span class="th">(สะโพกไก่เลาะกระดูก)</span></span></label>
-            <label class="check-item"><input type="checkbox" data-grocery="ground-pork"><span class="item-text"><span>Ground pork</span><span class="th">(หมูสับ)</span></span></label>
-            <label class="check-item"><input type="checkbox" data-grocery="sliced-pork"><span class="item-text"><span>Sliced pork</span><span class="th">(หมูสไลซ์)</span></span></label>
-            <label class="check-item"><input type="checkbox" data-grocery="eggs"><span class="item-text"><span>Eggs</span><span class="th">(ไข่ไก่)</span></span></label>
-            <label class="check-item"><input type="checkbox" data-grocery="sausages"><span class="item-text"><span>Sausages</span><span class="th">(ไส้กรอก)</span></span></label>
+          <section class="category-card" aria-labelledby="proteins-title"><h2 id="proteins-title">Proteins</h2>
+            <label class="check-item"><input type="checkbox" data-grocery="chicken-thighs"><span class="item-text">Boneless chicken thighs</span></label>
+            <label class="check-item"><input type="checkbox" data-grocery="ground-pork"><span class="item-text">Ground pork</span></label>
+            <label class="check-item"><input type="checkbox" data-grocery="sliced-pork"><span class="item-text">Sliced pork</span></label>
+            <label class="check-item"><input type="checkbox" data-grocery="eggs"><span class="item-text">Eggs</span></label>
+            <label class="check-item"><input type="checkbox" data-grocery="sausages"><span class="item-text">Sausages</span></label>
           </section>
-          <section class="category-card" aria-labelledby="vegetables-title">
-            <h2 id="vegetables-title">Vegetables<span class="th">(ผัก)</span></h2>
-            <label class="check-item"><input type="checkbox" data-grocery="broccoli"><span class="item-text"><span>Broccoli</span><span class="th">(บรอกโคลี)</span></span></label>
-            <label class="check-item"><input type="checkbox" data-grocery="carrots"><span class="item-text"><span>Carrots</span><span class="th">(แครอท)</span></span></label>
-            <label class="check-item"><input type="checkbox" data-grocery="yellow-onion"><span class="item-text"><span>Yellow onion</span><span class="th">(หอมใหญ่)</span></span></label>
-            <label class="check-item"><input type="checkbox" data-grocery="mushrooms"><span class="item-text"><span>Mushrooms</span><span class="th">(เห็ด)</span></span></label>
-            <label class="check-item"><input type="checkbox" data-grocery="cucumber"><span class="item-text"><span>Cucumber</span><span class="th">(แตงกวา)</span></span></label>
+          <section class="category-card" aria-labelledby="vegetables-title"><h2 id="vegetables-title">Vegetables</h2>
+            <label class="check-item"><input type="checkbox" data-grocery="broccoli"><span class="item-text">Broccoli</span></label>
+            <label class="check-item"><input type="checkbox" data-grocery="carrots"><span class="item-text">Carrots</span></label>
+            <label class="check-item"><input type="checkbox" data-grocery="yellow-onion"><span class="item-text">Yellow onion</span></label>
+            <label class="check-item"><input type="checkbox" data-grocery="mushrooms"><span class="item-text">Mushrooms</span></label>
+            <label class="check-item"><input type="checkbox" data-grocery="cucumber"><span class="item-text">Cucumber</span></label>
           </section>
-          <section class="category-card" aria-labelledby="seasonings-title">
-            <h2 id="seasonings-title">Seasonings<span class="th">(เครื่องปรุง)</span></h2>
-            <label class="check-item"><input type="checkbox" data-grocery="teriyaki"><span class="item-text"><span>Teriyaki sauce - Kikkoman</span><span class="th">(ซอสเทอริยากิ)</span></span></label>
-            <label class="check-item"><input type="checkbox" data-grocery="oyster-sauce"><span class="item-text"><span>Oyster sauce</span><span class="th">(ซอสหอยนางรม)</span></span></label>
-            <label class="check-item"><input type="checkbox" data-grocery="light-soy-sauce"><span class="item-text"><span>Light soy sauce</span><span class="th">(ซีอิ๊วขาว)</span></span></label>
-            <label class="check-item"><input type="checkbox" data-grocery="minced-garlic"><span class="item-text"><span>Minced garlic</span><span class="th">(กระเทียมสับกระปุก)</span></span></label>
+          <section class="category-card" aria-labelledby="seasonings-title"><h2 id="seasonings-title">Seasonings</h2>
+            <label class="check-item"><input type="checkbox" data-grocery="teriyaki"><span class="item-text">Teriyaki sauce - Kikkoman</span></label>
+            <label class="check-item"><input type="checkbox" data-grocery="oyster-sauce"><span class="item-text">Oyster sauce</span></label>
+            <label class="check-item"><input type="checkbox" data-grocery="light-soy-sauce"><span class="item-text">Light soy sauce</span></label>
+            <label class="check-item"><input type="checkbox" data-grocery="minced-garlic"><span class="item-text">Minced garlic</span></label>
           </section>
         </div>
       </section>
     </main>
-
-    <footer class="site-footer shell">
-      <span>Personal meal prep record</span>
-      <span class="th">(บันทึกการเตรียมอาหารส่วนตัว)</span>
-    </footer>
+    <footer class="site-footer">Personal meal prep record</footer>
   </body>
 </html>
