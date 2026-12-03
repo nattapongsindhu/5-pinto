@@ -11,7 +11,7 @@
 
 ## Features
 
-- **Pinto Menu (5-Day Bento Cards):** A 2-column responsive card grid for `Fri`–`Tue` with inline day badges, bilingual meal descriptions (`English` + `(Thai)`), and microwave reheating notes.
+- **Pinto Menu (5-Day Bento Cards):** A 2-column responsive card grid for `Fri`–`Tue` with inline day badges, English meal descriptions, and microwave reheating notes.
 - **Prep & Storage Guide:** Five actionable cards covering Thursday and Sunday batch-cooking windows, 28–32 oz 2-compartment glass containers, freezer backup storage, and reheating tips.
 - **Interactive Grocery Checklist:** 14 categorized items across `Proteins`, `Vegetables`, and `Seasonings`, with a live progress counter (`0 / 14 checked`), `localStorage` persistence, and one-click `Reset`.
 - **Light & Dark Mode:** A GitHub Primer theme toggle with persistent `localStorage` state across all pages.
