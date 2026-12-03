@@ -17,6 +17,10 @@
     }
   };
 
+  const readTextStorage = (key) => {
+    try { return localStorage.getItem(key); } catch { return null; }
+  };
+
   const preferredDark = () => window.matchMedia("(prefers-color-scheme: dark)").matches;
 
   const applyTheme = (theme, persist = true) => {
@@ -33,7 +37,7 @@
     }
   };
 
-  const storedTheme = readStorage(themeKey, null);
+  const storedTheme = readTextStorage(themeKey);
   applyTheme(storedTheme === "dark" || (storedTheme === null && preferredDark()) ? "dark" : "light", false);
   themeToggle?.addEventListener("click", () => {
     applyTheme(root.dataset.theme === "dark" ? "light" : "dark");
