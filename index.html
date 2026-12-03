@@ -3,68 +3,91 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A five-day bento menu planner with natural Thai translations.">
-    <title>5-pinto · Pinto menu</title>
+    <meta name="description" content="A five-day pinto menu planner with natural Thai translations.">
+    <title>5-pinto · Pinto Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
     <header class="site-header">
       <div class="topbar shell">
-        <a class="repo-name" href="index.html">nattapongsindhu / 5-pinto</a>
-        <span class="visibility">Private</span>
+        <div class="repo-identity">
+          <a class="repo-name" href="index.html">nattapongsindhu / 5-pinto</a>
+          <span class="visibility">Private</span>
+        </div>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">
+          <span aria-hidden="true" data-theme-icon>◐</span>
+          <span data-theme-label>Dark mode</span>
+        </button>
       </div>
       <nav class="repo-nav shell" aria-label="Primary navigation">
-        <a class="active" href="index.html"><span>Overview</span><span class="th">ภาพรวม</span></a>
-        <a href="prep.html"><span>Prep</span><span class="th">การเตรียมอาหาร</span></a>
-        <a href="grocery.html"><span>Grocery</span><span class="th">รายการซื้อของ</span></a>
+        <a class="active" href="index.html"><span>Overview</span><span class="th">(ภาพรวม)</span></a>
+        <a href="prep.html"><span>Prep &amp; Storage</span><span class="th">(การเตรียมและการจัดเก็บ)</span></a>
+        <a href="grocery.html"><span>Grocery List</span><span class="th">(รายการซื้อของ)</span></a>
       </nav>
     </header>
 
     <main class="shell page">
-      <section class="overview-card" aria-labelledby="page-title">
-        <div class="section-heading">
-          <div class="heading-title">
-            <span class="section-mark" aria-hidden="true">▤</span>
-            <div class="pair"><h1 id="page-title">Pinto Menu</h1><span class="th">เมนูข้าวกล่อง</span></div>
-          </div>
-          <div class="pair count"><span>5 days</span><span class="th">5 วันทำงาน</span></div>
-        </div>
+      <section class="page-intro" aria-labelledby="page-title">
+        <div class="eyebrow">WEEKLY PLAN<span class="th">(แผนประจำสัปดาห์)</span></div>
+        <h1 id="page-title">Pinto Menu<span class="th">(เมนูข้าวกล่อง)</span></h1>
+        <p>Friday–Tuesday workweek<span class="th">(ตารางทำงานวันศุกร์–อังคาร)</span></p>
+      </section>
 
-        <div class="schedule-wrap">
+      <section class="table-card" aria-labelledby="schedule-title">
+        <div class="card-heading">
+          <div class="bilingual">
+            <h2 id="schedule-title">Five-Day Schedule</h2>
+            <span class="th">(ตารางเมนู 5 วัน)</span>
+          </div>
+        </div>
+        <div class="table-scroll">
           <table class="schedule">
-            <caption><span>Friday–Tuesday workweek</span><span class="th">ตารางทำงานวันศุกร์ถึงวันอังคาร</span></caption>
+            <caption>
+              <span>Friday–Tuesday workweek</span>
+              <span class="th">(ตารางทำงานวันศุกร์–อังคาร)</span>
+            </caption>
             <thead>
               <tr>
-                <th scope="col"><span>Day</span><span class="th">วัน</span></th>
-                <th scope="col"><span>Main dish</span><span class="th">เมนูหลัก</span></th>
-                <th scope="col"><span>Sides &amp; notes</span><span class="th">เครื่องเคียงและหมายเหตุ</span></th>
+                <th scope="col"><span>Day</span><span class="th">(วัน)</span></th>
+                <th scope="col"><span>Main dish</span><span class="th">(เมนูหลัก)</span></th>
+                <th scope="col"><span>Sides</span><span class="th">(เครื่องเคียง)</span></th>
+                <th scope="col"><span>Prep note</span><span class="th">(หมายเหตุ)</span></th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <th scope="row"><span class="row-index">01</span><span>Fri</span><span class="th">ศุกร์</span></th>
-                <td><div class="pair"><strong>Japanese Pork Bowl</strong><span class="th">ข้าวหน้าหมูสไลซ์ผัดซอสญี่ปุ่น (Butadon)</span></div></td>
-                <td><div class="pair"><span>Soft onion and blanched broccoli</span><span class="th">หอมใหญ่ผัดนิ่มและบรอกโคลีลวก</span></div><span class="note">Frozen sliced pork cooks in five minutes and stays tender when reheated.<span class="th">หมูสไลซ์แช่แข็งสุกไวใน 5 นาที และยังนุ่มเมื่ออุ่นซ้ำ</span></span></td>
+                <th scope="row"><span class="day-pill"><span>Fri</span><span class="th">(ศุกร์)</span></span></th>
+                <td><div class="bilingual"><strong>Japanese Pork Bowl</strong><span class="th">(ข้าวหน้าหมูสไลซ์ผัดซอสญี่ปุ่น - Butadon)</span></div></td>
+                <td><div class="bilingual"><span>Soft onion &amp; blanched broccoli</span><span class="th">(หอมใหญ่ผัดนิ่มและบรอกโคลีลวก)</span></div></td>
+                <td><div class="bilingual"><span>Frozen sliced pork cooks in 5 mins and stays tender when reheated.</span><span class="th">(หมูสไลซ์แช่แข็งสุกไวใน 5 นาที และยังนุ่มเมื่ออุ่นซ้ำ)</span></div></td>
               </tr>
               <tr>
-                <th scope="row"><span class="row-index">02</span><span>Sat</span><span class="th">เสาร์</span></th>
-                <td><div class="pair"><strong>Chicken Teriyaki</strong><span class="th">ไก่สะโพกผัดซอสเทอริยากิ</span></div></td>
-                <td><div class="pair"><span>Carrot and blanched snow peas</span><span class="th">แครอทและถั่วลันเตาหวานลวก</span></div><span class="note">Chicken thigh keeps its moisture and does not turn tough after reheating.<span class="th">เนื้อไก่สะโพกมีความชุ่มฉ่ำ จึงไม่กระด้างเมื่ออุ่นซ้ำ</span></span></td>
+                <th scope="row"><span class="day-pill"><span>Sat</span><span class="th">(เสาร์)</span></span></th>
+                <td><div class="bilingual"><strong>Chicken Teriyaki</strong><span class="th">(ไก่สะโพกผัดซอสเทอริยากิ)</span></div></td>
+                <td><div class="bilingual"><span>Carrot &amp; blanched snow peas</span><span class="th">(แครอทและถั่วลันเตาหวานลวก)</span></div></td>
+                <td><div class="bilingual"><span>Chicken thigh keeps moisture and stays tender after microwaving.</span><span class="th">(เนื้อไก่สะโพกมีความชุ่มฉ่ำ ไม่กระด้างเมื่ออุ่นซ้ำ)</span></div></td>
               </tr>
               <tr>
-                <th scope="row"><span class="row-index">03</span><span>Sun</span><span class="th">อาทิตย์</span></th>
-                <td><div class="pair"><strong>Holy Basil Pork with Jammy Egg</strong><span class="th">หมูสับผัดกะเพรากับไข่ต้มยางมะตูม</span></div></td>
-                <td><div class="pair"><span>Sliced cucumber</span><span class="th">แตงกวาหั่นแว่น</span></div><span class="note">Keep the cucumber in a separate zip bag; a boiled egg uses less oil than a fried egg.<span class="th">แยกแตงกวาใส่ถุงซิปล็อก และใช้ไข่ต้มเพื่อลดน้ำมัน</span></span></td>
+                <th scope="row"><span class="day-pill"><span>Sun</span><span class="th">(อาทิตย์)</span></span></th>
+                <td><div class="bilingual"><strong>Holy Basil Pork with Jammy Egg</strong><span class="th">(หมูสับผัดกะเพรากับไข่ต้มยางมะตูม)</span></div></td>
+                <td><div class="bilingual"><span>Sliced cucumber in separate zip bag</span><span class="th">(แตงกวาหั่นแว่น แยกใส่ถุงซิปล็อก)</span></div></td>
+                <td><div class="bilingual"><span>Boiled egg reduces oil and lasts longer in the fridge than fried egg.</span><span class="th">(ใช้ไข่ต้มแทนไข่ดาวเพื่อลดน้ำมันและเก็บในตู้เย็นได้นานกว่า)</span></div></td>
               </tr>
               <tr>
-                <th scope="row"><span class="row-index">04</span><span>Mon</span><span class="th">จันทร์</span></th>
-                <td><div class="pair"><strong>Ginger Chicken or Oyster-Sauce Chicken</strong><span class="th">ไก่ผัดขิงหรือไก่ผัดน้ำมันหอยใส่เห็ด</span></div></td>
-                <td><div class="pair"><span>Shiitake or button mushrooms with spring onion</span><span class="th">เห็ดหอมหรือเห็ดแชมปิญองกับต้นหอม</span></div><span class="note">A light sauce keeps the rice from drying out in the microwave.<span class="th">ซอสขลุกขลิกช่วยให้ข้าวไม่แห้งเวลาอุ่นไมโครเวฟ</span></span></td>
+                <th scope="row"><span class="day-pill"><span>Mon</span><span class="th">(จันทร์)</span></span></th>
+                <td><div class="bilingual"><strong>Ginger Chicken or Oyster-Sauce Chicken</strong><span class="th">(ไก่ผัดขิง หรือ ไก่ผัดน้ำมันหอยใส่เห็ด)</span></div></td>
+                <td><div class="bilingual"><span>Shiitake or button mushrooms with spring onion</span><span class="th">(เห็ดหอมหรือเห็ดแชมปิญองกับต้นหอม)</span></div></td>
+                <td><div class="bilingual"><span>Light sauce keeps rice moist when reheated on Day 4.</span><span class="th">(น้ำซอสขลุกขลิกช่วยให้ข้าวไม่แห้งเวลาอุ่นไมโครเวฟในวันที่ 4)</span></div></td>
               </tr>
               <tr>
-                <th scope="row"><span class="row-index">05</span><span>Tue</span><span class="th">อังคาร</span></th>
-                <td><div class="pair"><strong>Thai-Style American Fried Rice</strong><span class="th">ข้าวผัดอเมริกันสไตล์ไทยหรือข้าวผัดไส้กรอกแฮม</span></div></td>
-                <td><div class="pair"><span>Sweet corn and green peas</span><span class="th">ข้าวโพดหวานและถั่วลันเตา</span></div><span class="note">A one-pan fridge-clearer for the final day.<span class="th">เมนูเคลียร์ตู้เย็นวันสุดท้าย ทำจบในกระทะเดียว</span></span></td>
+                <th scope="row"><span class="day-pill"><span>Tue</span><span class="th">(อังคาร)</span></span></th>
+                <td><div class="bilingual"><strong>Thai-Style American Fried Rice</strong><span class="th">(ข้าวผัดอเมริกันสไตล์ไทย หรือ ข้าวผัดไส้กรอกแฮม)</span></div></td>
+                <td><div class="bilingual"><span>Sweet corn &amp; green peas</span><span class="th">(ข้าวโพดหวานและถั่วลันเตา)</span></div></td>
+                <td><div class="bilingual"><span>One-pan fridge-clearer meal for the final workday.</span><span class="th">(เมนูเคลียร์ตู้เย็นวันสุดท้าย จบในกระทะเดียว)</span></div></td>
               </tr>
             </tbody>
           </table>
@@ -72,6 +95,9 @@
       </section>
     </main>
 
-    <footer class="site-footer shell"><span>Personal meal prep record</span><span class="th">บันทึกการเตรียมอาหารส่วนตัว</span></footer>
+    <footer class="site-footer shell">
+      <span>Personal meal prep record</span>
+      <span class="th">(บันทึกการเตรียมอาหารส่วนตัว)</span>
+    </footer>
   </body>
 </html>

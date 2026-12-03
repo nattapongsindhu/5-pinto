@@ -3,36 +3,72 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Batch cooking, storage, and reheating notes for the 5-pinto meal plan.">
-    <title>5-pinto · Prep</title>
+    <meta name="description" content="Organized batch cooking, storage, freezer, and reheating guidance.">
+    <title>5-pinto · Prep &amp; Storage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
     <header class="site-header">
-      <div class="topbar shell"><a class="repo-name" href="index.html">nattapongsindhu / 5-pinto</a><span class="visibility">Private</span></div>
+      <div class="topbar shell">
+        <div class="repo-identity">
+          <a class="repo-name" href="index.html">nattapongsindhu / 5-pinto</a>
+          <span class="visibility">Private</span>
+        </div>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">
+          <span aria-hidden="true" data-theme-icon>◐</span>
+          <span data-theme-label>Dark mode</span>
+        </button>
+      </div>
       <nav class="repo-nav shell" aria-label="Primary navigation">
-        <a href="index.html"><span>Overview</span><span class="th">ภาพรวม</span></a>
-        <a class="active" href="prep.html"><span>Prep</span><span class="th">การเตรียมอาหาร</span></a>
-        <a href="grocery.html"><span>Grocery</span><span class="th">รายการซื้อของ</span></a>
+        <a href="index.html"><span>Overview</span><span class="th">(ภาพรวม)</span></a>
+        <a class="active" href="prep.html"><span>Prep &amp; Storage</span><span class="th">(การเตรียมและการจัดเก็บ)</span></a>
+        <a href="grocery.html"><span>Grocery List</span><span class="th">(รายการซื้อของ)</span></a>
       </nav>
     </header>
 
     <main class="shell page">
-      <section class="content-card" aria-labelledby="prep-title">
-        <div class="section-heading">
-          <div class="heading-title"><span class="section-mark" aria-hidden="true">◫</span><div class="pair"><h1 id="prep-title">Prep &amp; Storage</h1><span class="th">การเตรียมและการจัดเก็บ</span></div></div>
-          <div class="pair count"><span>Two prep windows</span><span class="th">เตรียมอาหารสองช่วง</span></div>
-        </div>
-        <div class="info-grid">
-          <article class="info-block"><h2>Thursday afternoon</h2><p class="th">บ่ายวันพฤหัสบดี</p><p>Cook five portions of rice and prepare the Friday–Sunday dishes.</p><p class="th">หุงข้าว 5 กล่อง และทำเมนูสำหรับวันศุกร์ถึงวันอาทิตย์</p></article>
-          <article class="info-block"><h2>Sunday evening</h2><p class="th">เย็นวันอาทิตย์</p><p>Prepare the Monday–Tuesday dishes in about 20 minutes.</p><p class="th">ทำเมนูสำหรับวันจันทร์ถึงวันอังคาร ใช้เวลาประมาณ 20 นาที</p></article>
-          <article class="info-block"><h2>Container setup</h2><p class="th">การจัดกล่อง</p><p>Use 28–32 oz two-compartment glass containers. Keep rice and sauce separate.</p><p class="th">ใช้กล่องแก้ว 2 ช่อง ขนาด 28–32 ออนซ์ แยกข้าวกับน้ำซอส</p></article>
-          <article class="info-block"><h2>Freezer backup</h2><p class="th">มื้อสำรองแช่แข็ง</p><p>Flatten portions in zip bags and freeze for up to two or three weeks.</p><p class="th">แบ่งใส่ถุงซิปล็อก รีดให้แบน แล้วแช่แข็งได้นาน 2–3 สัปดาห์</p></article>
-          <article class="info-block info-block-wide"><h2>Reheating guide</h2><p class="th">วิธีอุ่นอาหาร</p><p>Sprinkle one tablespoon of water over the rice, leave the lid slightly open, and microwave for 2–2.5 minutes.</p><p class="th">พรมน้ำ 1 ช้อนโต๊ะบนข้าว แง้มฝา แล้วอุ่นไมโครเวฟ 2–2.5 นาที</p></article>
-        </div>
+      <section class="page-intro" aria-labelledby="prep-title">
+        <div class="eyebrow">PREP GUIDE<span class="th">(คู่มือเตรียมอาหาร)</span></div>
+        <h1 id="prep-title">Prep &amp; Storage<span class="th">(การเตรียมและการจัดเก็บ)</span></h1>
+        <p>Five simple rules for a ready-to-go workweek<span class="th">(5 ขั้นตอนง่าย ๆ สำหรับมื้อพร้อมทานในวันทำงาน)</span></p>
+      </section>
+
+      <section class="card-grid prep-grid" aria-label="Prep and storage rules">
+        <article class="info-card">
+          <div class="card-icon" aria-hidden="true">◷</div>
+          <h2>Thursday Afternoon<span class="th">(บ่ายวันพฤหัสบดี)</span></h2>
+          <p>Cook 5 portions of rice and prepare Fri–Sun dishes.<span class="th">(หุงข้าว 5 กล่อง และทำเมนูสำหรับวันศุกร์–อาทิตย์)</span></p>
+        </article>
+        <article class="info-card">
+          <div class="card-icon" aria-hidden="true">◷</div>
+          <h2>Sunday Evening<span class="th">(เย็นวันอาทิตย์)</span></h2>
+          <p>Prepare Mon–Tue dishes in ~20 minutes.<span class="th">(ทำเมนูสำหรับวันจันทร์–อังคาร ใช้เวลาประมาณ 20 นาที)</span></p>
+        </article>
+        <article class="info-card">
+          <div class="card-icon" aria-hidden="true">▣</div>
+          <h2>Container Setup<span class="th">(การจัดกล่อง)</span></h2>
+          <p>Use 28–32 oz 2-compartment glass containers to separate rice and sauce.<span class="th">(ใช้กล่องแก้ว 2 ช่อง ขนาด 28–32 ออนซ์ แยกข้าวกับน้ำซอส)</span></p>
+        </article>
+        <article class="info-card">
+          <div class="card-icon" aria-hidden="true">❄</div>
+          <h2>Freezer Backup<span class="th">(มื้อสำรองแช่แข็ง)</span></h2>
+          <p>Flatten extra portions in zip bags and freeze for 2–3 weeks.<span class="th">(แบ่งใส่ถุงซิปล็อก รีดให้แบน แล้วแช่แข็งได้นาน 2–3 สัปดาห์)</span></p>
+        </article>
+        <article class="info-card">
+          <div class="card-icon" aria-hidden="true">↻</div>
+          <h2>Reheating Guide<span class="th">(วิธีอุ่นอาหาร)</span></h2>
+          <p>Sprinkle 1 tbsp water over rice, leave the lid slightly open, microwave 2–2.5 mins.<span class="th">(พรมน้ำ 1 ช้อนโต๊ะบนข้าว แง้มฝา แล้วอุ่นไมโครเวฟ 2–2.5 นาที)</span></p>
+        </article>
       </section>
     </main>
 
-    <footer class="site-footer shell"><span>Personal meal prep record</span><span class="th">บันทึกการเตรียมอาหารส่วนตัว</span></footer>
+    <footer class="site-footer shell">
+      <span>Personal meal prep record</span>
+      <span class="th">(บันทึกการเตรียมอาหารส่วนตัว)</span>
+    </footer>
   </body>
 </html>
