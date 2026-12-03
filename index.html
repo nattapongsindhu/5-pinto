@@ -6,22 +6,14 @@
     <meta name="description" content="เมนูข้าวกล่อง 5 วันทำงานและรายการเตรียมอาหาร">
     <title>5-pinto · Bento menu planner</title>
     <link rel="stylesheet" href="styles.css">
-    <script>
-      (() => {
-        const stored = localStorage.getItem('5-pinto-theme');
-        const preferred = stored || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-        document.documentElement.dataset.theme = preferred;
-      })();
-    </script>
   </head>
   <body>
     <header class="site-header">
       <div class="topbar shell">
         <div class="identity">
-          <a class="repo-name" href="./" aria-label="5-pinto home">nattapongsindhu / 5-pinto</a>
+          <a class="repo-name" href="./">nattapongsindhu / 5-pinto</a>
           <span class="visibility">Private</span>
         </div>
-        <button class="theme-button" type="button" data-theme-toggle aria-label="เปลี่ยนโหมดสี" title="เปลี่ยนโหมดสี">◐</button>
       </div>
       <nav class="repo-nav shell" aria-label="เมนูหลัก">
         <a class="active" href="#overview">Overview</a>
@@ -37,106 +29,94 @@
             <span class="section-mark" aria-hidden="true">▤</span>
             <h1 id="page-title">BENTO MENU</h1>
           </div>
-          <span class="count" id="visible-count">5 days</span>
+          <span class="count">5 days</span>
         </div>
 
-        <div class="schedule-toolbar">
-          <p class="schedule-meta">Fri–Tue workweek <span aria-hidden="true">·</span> prep Wed–Thu</p>
-          <div class="day-filters" role="group" aria-label="กรองตามวัน">
-            <button class="filter-button selected" type="button" data-filter="all" aria-pressed="true">All</button>
-            <button class="filter-button" type="button" data-filter="fri" aria-pressed="false">Fri</button>
-            <button class="filter-button" type="button" data-filter="sat" aria-pressed="false">Sat</button>
-            <button class="filter-button" type="button" data-filter="sun" aria-pressed="false">Sun</button>
-            <button class="filter-button" type="button" data-filter="mon" aria-pressed="false">Mon</button>
-            <button class="filter-button" type="button" data-filter="tue" aria-pressed="false">Tue</button>
-          </div>
-        </div>
-
-        <div class="schedule" aria-label="ตารางเมนูข้าวกล่อง">
-          <article class="menu-row" data-day="fri">
-            <span class="row-index">05</span>
-            <div class="row-content">
-              <div class="row-title"><span class="row-date">FRI</span><h2>ข้าวหน้าหมูสไลซ์ผัดซอสญี่ปุ่น</h2><span class="dish-en">Butadon</span></div>
-              <p>หอมใหญ่ผัดนิ่ม <span aria-hidden="true">→</span> บรอกโคลีลวก <span class="row-note">ใช้หมูสไลซ์แช่แข็ง สุกไวใน 5 นาที ซอสซึมเข้าเนื้อ อุ่นแล้วนุ่ม</span></p>
-            </div>
-          </article>
-          <article class="menu-row" data-day="sat">
-            <span class="row-index">04</span>
-            <div class="row-content">
-              <div class="row-title"><span class="row-date">SAT</span><h2>ไก่สะโพกผัดซอสเทอริยากิ</h2><span class="dish-en">Chicken Teriyaki</span></div>
-              <p>แครอท <span aria-hidden="true">+</span> ถั่วลันเตาหวานลวก <span class="row-note">ใช้เนื้อส่วนสะโพก (Chicken Thigh) มีไขมันแทรก อุ่นซ้ำแล้วเนื้อไม่กระด้าง</span></p>
-            </div>
-          </article>
-          <article class="menu-row" data-day="sun">
-            <span class="row-index">03</span>
-            <div class="row-content">
-              <div class="row-title"><span class="row-date">SUN</span><h2>หมูสับผัดกะเพรา + ไข่ต้มยางมะตูม</h2></div>
-              <p>แตงกวาหั่นแว่น <span class="row-note">แยกใส่ถุงซิปล็อก · ทำง่าย ใช้ไข่ต้มแทนไข่ดาวเพื่อลดน้ำมันและเก็บในตู้เย็นได้นานกว่า</span></p>
-            </div>
-          </article>
-          <article class="menu-row" data-day="mon">
-            <span class="row-index">02</span>
-            <div class="row-content">
-              <div class="row-title"><span class="row-date">MON</span><h2>ไก่ผัดขิง / ไก่ผัดน้ำมันหอยใส่เห็ด</h2></div>
-              <p>เห็ดหอมหรือเห็ดแชมปิญอง <span aria-hidden="true">+</span> ต้นหอม <span class="row-note">น้ำซอสขลุกขลิกช่วยให้ข้าวไม่แห้งเวลาอุ่นไมโครเวฟวันที่ 4</span></p>
-            </div>
-          </article>
-          <article class="menu-row" data-day="tue">
-            <span class="row-index">01</span>
-            <div class="row-content">
-              <div class="row-title"><span class="row-date">TUE</span><h2>ข้าวผัดอเมริกันสไตล์ไทย / ข้าวผัดไส้กรอกแฮม</h2></div>
-              <p>ข้าวโพดหวาน <span aria-hidden="true">+</span> ถั่วลันเตา <span class="row-note">เมนูเคลียร์ตู้เย็นวันสุดท้าย จบในกระทะเดียว</span></p>
-            </div>
-          </article>
+        <div class="schedule-wrap">
+          <table class="schedule">
+            <caption>Fri–Tue workweek · prep Wed–Thu</caption>
+            <thead>
+              <tr>
+                <th scope="col">Day</th>
+                <th scope="col">Main dish</th>
+                <th scope="col">Side / prep note</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="row-index">05</span> Fri</th>
+                <td><strong>ข้าวหน้าหมูสไลซ์ผัดซอสญี่ปุ่น</strong> <small>Butadon</small></td>
+                <td>หอมใหญ่ผัดนิ่ม + บรอกโคลีลวก <span class="row-note">หมูสไลซ์แช่แข็ง สุกไวใน 5 นาที ซอสซึมเข้าเนื้อ อุ่นแล้วนุ่ม</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="row-index">04</span> Sat</th>
+                <td><strong>ไก่สะโพกผัดซอสเทอริยากิ</strong> <small>Chicken Teriyaki</small></td>
+                <td>แครอท + ถั่วลันเตาหวานลวก <span class="row-note">Chicken Thigh มีไขมันแทรก อุ่นซ้ำแล้วไม่กระด้าง</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="row-index">03</span> Sun</th>
+                <td><strong>หมูสับผัดกะเพรา + ไข่ต้มยางมะตูม</strong></td>
+                <td>แตงกวาหั่นแว่น <span class="row-note">แยกถุงซิปล็อก ใช้ไข่ต้มแทนไข่ดาวเพื่อลดน้ำมัน</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="row-index">02</span> Mon</th>
+                <td><strong>ไก่ผัดขิง / ไก่ผัดน้ำมันหอยใส่เห็ด</strong></td>
+                <td>เห็ดหอมหรือเห็ดแชมปิญอง + ต้นหอม <span class="row-note">ซอสขลุกขลิกช่วยให้ข้าวไม่แห้งเวลาอุ่น</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="row-index">01</span> Tue</th>
+                <td><strong>ข้าวผัดอเมริกันสไตล์ไทย / ข้าวผัดไส้กรอกแฮม</strong></td>
+                <td>ข้าวโพดหวาน + ถั่วลันเตา <span class="row-note">เมนูเคลียร์ตู้เย็นวันสุดท้าย จบในกระทะเดียว</span></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
       <section class="compact-panels" aria-label="ข้อมูลเพิ่มเติม">
         <details id="prep" class="compact-panel">
-          <summary><span>PREP & STORAGE</span><span class="summary-hint">Wed–Thu / Sun</span></summary>
+          <summary><span>PREP &amp; STORAGE</span><span class="summary-hint">Wed–Thu / Sun</span></summary>
           <div class="panel-content">
             <div class="note-grid">
-              <div><strong>Thu afternoon</strong><p>พฤหัสบดีบ่าย: หุงข้าว 5 กล่อง + ทำเมนูศุกร์–อาทิตย์</p></div>
-              <div><strong>Sun evening</strong><p>อาทิตย์เย็น: ทำเมนูจันทร์–อังคาร ใช้เวลา ~20 นาที</p></div>
-              <div><strong>Storage</strong><p>กล่องแก้ว 2 ช่อง (28–32 oz) แยกข้าวกับน้ำซอส · มื้อสำรองแบ่งใส่ถุงซิปล็อกรีดแบนแช่ Freezer เก็บได้ 2–3 สัปดาห์</p></div>
-              <div><strong>Reheating</strong><p>พรมน้ำเปล่า 1 ช้อนโต๊ะบนข้าว แง้มฝา อุ่นไมโครเวฟ 2–2.5 นาที</p></div>
+              <div><strong>Thu afternoon</strong><p>หุงข้าว 5 กล่อง + ทำเมนูศุกร์–อาทิตย์</p></div>
+              <div><strong>Sun evening</strong><p>ทำเมนูจันทร์–อังคาร ใช้เวลา ~20 นาที</p></div>
+              <div><strong>Storage</strong><p>กล่องแก้ว 2 ช่อง 28–32 oz แยกข้าวกับน้ำซอส · มื้อสำรองใส่ถุงซิปล็อกรีดแบนแช่ Freezer 2–3 สัปดาห์</p></div>
+              <div><strong>Reheating</strong><p>พรมน้ำ 1 ช้อนโต๊ะบนข้าว แง้มฝา อุ่นไมโครเวฟ 2–2.5 นาที</p></div>
             </div>
           </div>
         </details>
 
         <details id="grocery" class="compact-panel">
-          <summary><span>GROCERY CHECKLIST</span><span class="summary-hint" id="grocery-count">0 / 14</span></summary>
+          <summary><span>GROCERY CHECKLIST</span><span class="summary-hint">14 items</span></summary>
           <div class="panel-content grocery-content">
             <div class="grocery-group">
-              <h3>Proteins</h3>
-              <label><input type="checkbox" data-grocery="chicken">สะโพกไก่เลาะกระดูก <small>Chicken Thighs</small></label>
-              <label><input type="checkbox" data-grocery="ground-pork">หมูสับ <small>Ground Pork</small></label>
-              <label><input type="checkbox" data-grocery="sliced-pork">หมูสไลซ์ <small>Sliced Pork</small></label>
-              <label><input type="checkbox" data-grocery="eggs">ไข่ไก่</label>
-              <label><input type="checkbox" data-grocery="sausage">ไส้กรอก</label>
+              <h2>Proteins</h2>
+              <label><input type="checkbox">สะโพกไก่เลาะกระดูก <small>Chicken Thighs</small></label>
+              <label><input type="checkbox">หมูสับ <small>Ground Pork</small></label>
+              <label><input type="checkbox">หมูสไลซ์ <small>Sliced Pork</small></label>
+              <label><input type="checkbox">ไข่ไก่</label>
+              <label><input type="checkbox">ไส้กรอก</label>
             </div>
             <div class="grocery-group">
-              <h3>Vegetables</h3>
-              <label><input type="checkbox" data-grocery="broccoli">บรอกโคลี</label>
-              <label><input type="checkbox" data-grocery="carrot">แครอท</label>
-              <label><input type="checkbox" data-grocery="onion">หอมใหญ่</label>
-              <label><input type="checkbox" data-grocery="mushroom">เห็ด</label>
-              <label><input type="checkbox" data-grocery="cucumber">แตงกวา</label>
+              <h2>Vegetables</h2>
+              <label><input type="checkbox">บรอกโคลี</label>
+              <label><input type="checkbox">แครอท</label>
+              <label><input type="checkbox">หอมใหญ่</label>
+              <label><input type="checkbox">เห็ด</label>
+              <label><input type="checkbox">แตงกวา</label>
             </div>
             <div class="grocery-group">
-              <h3>Seasonings</h3>
-              <label><input type="checkbox" data-grocery="teriyaki">ซอสเทอริยากิ <small>Kikkoman</small></label>
-              <label><input type="checkbox" data-grocery="oyster">ซอสหอยนางรม</label>
-              <label><input type="checkbox" data-grocery="soy">ซีอิ๊วขาว</label>
-              <label><input type="checkbox" data-grocery="garlic">กระเทียมสับกระปุก</label>
+              <h2>Seasonings</h2>
+              <label><input type="checkbox">ซอสเทอริยากิ <small>Kikkoman</small></label>
+              <label><input type="checkbox">ซอสหอยนางรม</label>
+              <label><input type="checkbox">ซีอิ๊วขาว</label>
+              <label><input type="checkbox">กระเทียมสับกระปุก</label>
             </div>
-            <button class="reset-button" type="button" data-reset>Reset checklist</button>
           </div>
         </details>
       </section>
     </main>
 
     <footer class="site-footer shell">personal meal prep record</footer>
-    <script src="script.js" defer></script>
   </body>
 </html>
